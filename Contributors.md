@@ -3,6 +3,7 @@ Helllloo world! From this repo.
 [Dev]
 - [Gaurav Rajput](https://github.com/gaurav-rajput31)
 - [Nithika Bandara](https://github.com/NithikaNB)
+- [Shivateja](https://github.com/Shivateja2004)
 - [Amal Nourin](https://github.com/amalnourin)
 - [Yashaswini Durga ](https://github.com/YashaswiniDurga)
 - [Livindu Jayasinghe](https://github.com/livindu-j)
